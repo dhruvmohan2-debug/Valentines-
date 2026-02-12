@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Kiran ❤️</title>
+<style>
+body {
+  background-color: #ffe6eb;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 80px;
+}
+
+h1 {
+  color: #ff4d6d;
+}
+
+p {
+  font-size: 18px;
+}
+
+button {
+  font-size: 20px;
+  padding: 12px 25px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.yes {
+  background-color: #ff4d6d;
+  color: white;
+}
+
+.no {
+  background-color: #cccccc;
+  position: absolute;
+}
+</style>
+
+<script>
+function moveButton() {
+  const button = document.getElementById("noBtn");
+  const x = Math.random() * (window.innerWidth - 100);
+  const y = Math.random() * (window.innerHeight - 50);
+  button.style.left = x + "px";
+  button.style.top = y + "px";
+}
+</script>
+</head>
+
+<body>
+
+<h1>Kiran 💖</h1>
+<p>I have one important question for you</p>
+
+<h2>Will you be my Valentine 💌</h2>
+
+<button class="yes" onclick="alert('YAY ❤️ I was hoping you would say yes Kiran')">
+Yes 💕
+</button>
+
+<button id="noBtn" class="no" onmouseover="moveButton()">
+No 😅
+</button>
+
+</body>
+</html>
